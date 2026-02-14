@@ -432,12 +432,12 @@ html {
 /* About Us */
 .about-us {
   width: 100%;
-  height: 80vh;
   display: flex;
-  align-items: start;
   justify-content: space-between;
   padding: 15px 50px;
   column-gap: 25px;
+  align-items: start;
+  min-height: fit-content;
 }
 
 .about-us-left {
@@ -497,7 +497,7 @@ html {
 
 .about-us-right {
   width: 100%;
-  height: 100%;
+  height: fit-content;
   display: flex;
   flex-direction: column;
   align-items: start;
@@ -506,7 +506,7 @@ html {
 
 .aur-cont {
   width: 100%;
-  height: 100%;
+  height: auto;
   display: flex;
 }
 
@@ -524,7 +524,7 @@ html {
 /* Trip Section */
 .trip-section {
   width: 100%;
-  min-height: 75vh;
+  min-height: fit-content;
   display: flex;
   flex-direction: column;
   background-color: #fafafa;
@@ -597,7 +597,7 @@ html {
 /* Expert Section */
 .expert-section {
   width: 100%;
-  min-height: 60vh;
+  min-height: fit-content;
   display: flex;
   flex-direction: column;
   align-items: start;
@@ -700,7 +700,7 @@ html {
 /* Contact Section */
 .contact-section {
   width: 100%;
-  min-height: auto;
+  min-height: fit-content;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -723,7 +723,7 @@ html {
 .contact-us {
   background-image: url(./nature\ 7.jpg);
   width: 100%;
-  height: 100%;
+  height: fit-content;
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -923,4 +923,521 @@ html {
 .additional-one-icon {
   display: flex;
   column-gap: 0.7rem;
+}
+
+/* Media */
+/* tablet */
+@media (max-width: 1024px) {
+  /* Hero Section */
+  .hc-one-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .hc-one-prg p {
+    font-size: 17px;
+  }
+
+  .hc-img-one {
+    height: 220px;
+  }
+
+  .hc-img-twoo {
+    height: 220px;
+  }
+
+  .hc-three {
+    margin-top: 1.2rem;
+  }
+  .hc-three-left h2 {
+    font-size: 1.5rem;
+  }
+
+  .hc-three-prg p {
+    font-size: 15.5px;
+  }
+
+  .hc-three-ratings {
+    margin-top: 1.2rem;
+  }
+  .hc-three-ratings h2 {
+    font-size: 1.7rem;
+  }
+
+  .hc-three-ratings p {
+    font-size: 15px;
+  }
+
+  .hero-container-end {
+    margin-top: 1.3rem;
+  }
+
+  /* About Us */
+  .about-us {
+    flex-direction: column;
+    padding: 15px 25px;
+    height: fit-content;
+  }
+
+  .about-us-left {
+    width: 100%;
+  }
+
+  .au-left-imgtwo {
+    height: 280px;
+    width: 48%;
+  }
+
+  .au-left-imgone {
+    width: 48%;
+  }
+
+  .aur-cont {
+    column-gap: 1.8rem;
+  }
+
+  .about-us-right {
+    margin-top: 1.8rem;
+    row-gap: 2.4rem;
+  }
+
+  .about-us-right h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-us-right p {
+    font-size: 1.3rem;
+  }
+
+  /* Trip */
+  .trip-section {
+    margin-top: 2rem;
+  }
+
+  .trip-header {
+    margin-top: 1.2rem;
+  }
+
+  .trip-header h1 {
+    font-size: 1.9rem;
+  }
+
+  .trip-header p {
+    font-size: 15.5px;
+    padding-top: 9px;
+  }
+
+  .trip-content-one {
+    row-gap: 1.3rem;
+  }
+
+  .trip-content-two {
+    row-gap: 1.3rem;
+  }
+
+  .trip-content-cont {
+    margin-top: 0.8rem;
+  }
+
+  .trip-content-one p {
+    font-size: 15.5px;
+  }
+
+  .trip-content-two p {
+    font-size: 15.5px;
+  }
+
+  /* Expert */
+  .expert-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .expert-header p {
+    font-size: 17.5px;
+  }
+
+  .expert-profile {
+    column-gap: 12px;
+  }
+
+  .expert-profile-cont h2 {
+    font-size: 1.5rem;
+  }
+
+  .expert-profile-cont p {
+    font-size: 15px;
+  }
+
+  .expert-profile-cont {
+    row-gap: 0.5rem;
+  }
+
+  /* Contact Us */
+  .contact-section {
+    height: 400px;
+    margin-top: 2.5rem;
+  }
+
+  .contact-us h1 {
+    font-size: 3.7rem;
+    line-height: 3.8rem;
+  }
+
+  .contact-us p {
+    font-size: 17px;
+    margin-top: 18px;
+    padding-bottom: 20px;
+  }
+
+  /* Footer */
+  .footer-one {
+    row-gap: 20px;
+    width: 35%;
+  }
+
+  .footer-one h2 {
+    font-size: 1.6rem;
+  }
+
+  .footer-one p {
+    font-size: 15px;
+  }
+
+  .footer-two {
+    width: 40%;
+    row-gap: 10px;
+  }
+
+  .footer-two h2 {
+    font-size: 1.6rem;
+  }
+
+  .footer-two p {
+    font-size: 15px;
+  }
+
+  .footer-three {
+    width: 30%;
+    row-gap: 15px;
+  }
+
+  .footer-three h2 {
+    font-size: 1.6rem;
+  }
+
+  .footer-three p {
+    font-size: 15px;
+  }
+
+  .footer-media {
+    column-gap: 5px;
+  }
+
+  .footer-four {
+    width: 40%;
+    row-gap: 15px;
+  }
+
+  .footer-four p {
+    font-size: 15px;
+  }
+
+  .email-footer {
+    width: 200px;
+  }
+
+  .footer-additional {
+    margin-top: 1.2rem;
+  }
+
+  .footer-additional p {
+    font-size: 18px;
+  }
+
+  .additional-one {
+    row-gap: 13px;
+  }
+}
+
+/* mobile */
+@media (max-width: 780px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-lang {
+    display: none;
+  }
+
+  /* Hero Section */
+  br {
+    display: none;
+  }
+
+  .hero-section {
+    padding: 15px 25px;
+  }
+
+  .hc-one {
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+  }
+
+  .hc-one-header {
+    width: 100%;
+  }
+
+  .hc-one-header h1 {
+    font-size: 3.5rem;
+  }
+
+  .hc-one-prg {
+    width: 100%;
+    margin-top: 1.2rem;
+  }
+
+  .hc-one-prg p {
+    font-size: 1.4rem;
+  }
+
+  .hc-img-one {
+    width: 33%;
+  }
+
+  .hc-img-two {
+    width: 66%;
+    column-gap: 15px;
+  }
+
+  .hc-two {
+    column-gap: 15px;
+    margin-top: 2.7rem;
+  }
+
+  .hc-three {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 4rem;
+  }
+
+  .hc-three-left {
+    width: 100%;
+  }
+
+  .hc-three-left h2 {
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+  }
+
+  .hc-three-right {
+    width: 100%;
+  }
+
+  .hc-three-right p {
+    font-size: 1.4rem;
+  }
+
+  .hc-three-ratings {
+    flex-wrap: wrap;
+    row-gap: 1.5rem;
+    margin-top: 1.7rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .hc-three-ratings h2 {
+    font-size: 2.7rem;
+  }
+
+  .hc-three-ratings p {
+    font-size: 1.4rem;
+  }
+
+  .hero-container-end {
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 2rem;
+    row-gap: 1rem;
+  }
+
+  /* About US */
+  .about-us {
+    flex-direction: column;
+    padding: 15px 25px;
+    height: fit-content;
+  }
+
+  .about-us-left {
+    width: 100%;
+  }
+
+  .au-left-imgtwo {
+    height: 280px;
+    width: 48%;
+  }
+
+  .au-left-imgone {
+    width: 48%;
+  }
+
+  .aur-cont {
+    column-gap: 1.8rem;
+  }
+
+  .about-us-right {
+    margin-top: 1.8rem;
+    row-gap: 2.4rem;
+  }
+
+  .about-us-right h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-us-right p {
+    font-size: 1.3rem;
+  }
+
+  /* Trip Section */
+
+  .trip-header p {
+    font-size: 17px;
+  }
+
+  .trip-content {
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+    padding: 15px 25px;
+  }
+
+  .trip-content p {
+    font-size: 18px;
+  }
+
+  .trip-content-one {
+    width: 100%;
+  }
+
+  .trip-content-two {
+    width: 100%;
+  }
+
+  /* Expert Section */
+  .expert-header {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .expert-header h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .expert-header p {
+    width: 100%;
+    text-align: center;
+    font-size: 1.4rem;
+  }
+
+  .expert-section {
+    padding: 15px 25px;
+    margin-top: 2.7rem;
+  }
+
+  .expert-profile {
+    flex-wrap: wrap;
+    row-gap: 2rem;
+  }
+
+  .expert-profile-cont {
+    width: 48%;
+  }
+
+  /* Contact Section */
+  .contact-us {
+    row-gap: 1.1rem;
+  }
+
+  .contact-us {
+    padding: 2rem;
+  }
+
+  .contact-us h1 {
+    font-size: 2rem;
+    line-height: 40px;
+  }
+
+  .contact-us p {
+    font-size: 22px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 15px 25px;
+  }
+  .footer-main {
+    flex-direction: column;
+    margin-top: 25px;
+  }
+
+  .footer-one {
+    width: 100%;
+  }
+
+  .footer-one h2 {
+    font-size: 2.5rem;
+  }
+
+  .footer-one p {
+    font-size: 17.5px;
+  }
+
+  .footer-two {
+    width: 100%;
+    padding-left: 0rem;
+    margin-top: 2rem;
+    row-gap: 1.2rem;
+  }
+
+  .footer-three {
+    margin-top: 2rem;
+    width: 100%;
+  }
+
+  .footer-media {
+    font-size: 2rem;
+  }
+
+  .footer-four {
+    margin-top: 2rem;
+    width: 100%;
+  }
+
+  .footer-four p {
+    font-size: 18px;
+  }
+
+  .email-footer {
+    width: 100%;
+  }
+
+  .footer-additional {
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+  }
+
+  .additional-two {
+    margin-top: 40px;
+  }
+
+  .additional-two p {
+    font-size: 20px;
+  }
 }
