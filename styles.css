@@ -925,10 +925,19 @@ html {
   column-gap: 0.7rem;
 }
 
+#menu {
+  display: none;
+}
+
 /* Media */
 /* tablet */
 @media (max-width: 1024px) {
   /* Hero Section */
+
+  #menu {
+    display: none;
+  }
+
   .hc-one-header h1 {
     font-size: 2.5rem;
   }
@@ -1439,5 +1448,9 @@ html {
 
   .additional-two p {
     font-size: 20px;
+  }
+
+  #menu {
+    display: block;
   }
 }
